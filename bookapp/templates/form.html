@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head><title>Add Book</title>
+<style>
+    body { font-family: sans-serif; max-width: 400px; margin: 2rem auto; padding: 0 1rem; }
+    label { display: block; margin-top: 1rem; }
+    input, textarea { width: 100%; padding: 6px; }
+    button { margin-top: 1rem; padding: 8px 16px; }
+</style>
+</head>
+<body>
+    <h1>Add Book</h1>
+    <form method="post" action="/add">
+        <label>Title <input type="text" name="title" required></label>
+        <label>Author <input type="text" name="author" required></label>
+        <label>ISBN <input type="text" name="isbn"></label>
+        <label>Year <input type="number" name="year"></label>
+        <label>Genre <input type="text" name="genre"></label>
+        <button type="submit">Save</button>
+    </form>
+    <a href="/">← Back</a>
+</body>
+</html>

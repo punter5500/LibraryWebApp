@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Books</title>
+    <style>
+        body { font-family: sans-serif; max-width: 700px; margin: 2rem auto; padding: 0 1rem; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { text-align: left; padding: 8px; border-bottom: 1px solid #ddd; }
+        a { color: #0066cc; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <h1>My Books</h1>
+    <a href="/add">+ Add Book</a>
+    <table>
+        <tr><th>Title</th><th>Author</th><th>Year</th><th>Genre</th></tr>
+        {% for book in books %}
+        <tr>
+            <td>{{ book.title }}</td>
+            <td>{{ book.author }}</td>
+            <td>{{ book.year or "" }}</td>
+            <td>{{ book.genre or "" }}</td>
+        </tr>
+        {% else %}
+        <tr><td colspan="4">No books yet.</td></tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
